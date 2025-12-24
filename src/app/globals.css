@@ -5,22 +5,136 @@
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+.imagebg {
+  background-image: url("/images/jay.jpeg");
+  background-size: cover;
+  background-position: contain;
+  background-repeat: no-repeat;
+  /* height: 90v;
+   object-fit: cover;  */
+  height: 90vh;
+  width: 100%;
+
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.heroimg2 {
+  background-image: url("/images/jay.jpeg");
+  background-size: 5%;
+  background-position: bottom left, bottom right;
+  /* makes 2 images fit across width and height */
+  background-repeat: repeat;
+  height: 90vh;
+  width: 100%;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.heroimg {
+  background-image: url("/images/jay.jpeg");
+  background-size: 45%;
+  background-position: bottom left, top right;
+  /* makes 2 images fit across width and height */
+  background-repeat: repeat;
+  height: 90vh;
+  width: 100%;
 }
+.contactImg {
+  background-image: url("/images/contact.webp");
+  background-size: cover;
+  background-position: center;
+
+  background-repeat: no-repeat;
+  height: 33vh;
+  width: 100%;
+}
+
+.slide4 {
+  background-image: url("/images/jay.jpeg");
+  background-size: 1%;
+  background-position: bottom left, top right;
+  /* makes 2 images fit across width and height */
+  background-repeat: repeat;
+  height: 90vh;
+  width: 100%;
+}
+
+
+
+.imagebg2 {
+  background-image: url("/images/jay.jpeg");
+  background-size: cover;
+  background-position: contain;
+  background-repeat: no-repeat;
+  /* height: 90v;
+   object-fit: cover;  */
+  height: 90vh;
+  width: 100%;
+
+}
+
+.aboutImg{
+  background-image: url("/images/jay.jpeg");
+  background-size: cover;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  height: 350px;
+  width: 100%;
+}
+
+
+/* ===== Background Video ===== */
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 40vh;
+  overflow: hidden;
+}
+
+.bgVideo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+
+.overlayContent {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+/* Left overlay inside video */
+.video-left-overlay {
+  position: absolute;
+  top: 14rem;
+  left: 10rem;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-weight: 500;
+}
+
+.video-left-overlay a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  text-decoration: none;
+  padding-left: 25px;
+}
+
+.video-left-overlay a:hover {
+  text-decoration: underline;
+}
+
